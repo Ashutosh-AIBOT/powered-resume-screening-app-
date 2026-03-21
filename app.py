@@ -9,6 +9,8 @@ except ImportError:
 
 from dotenv import load_dotenv              # type: ignore
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 # Now you can create ChatOpenAI instance without hardcoding keys
